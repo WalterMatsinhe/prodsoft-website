@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #F36B2B;
+  --color-primary-dark: #C25616;
+  --color-primary-light: #FF9A5C;
+  --color-secondary: #5C7C8A;
+  --color-accent: #00D4FF;
+  --color-background: #0F1B2D;
+  --color-background-light: #FFFFFF;
+  --color-background-dark: #0B1929;
+  --color-foreground: #EDF2F7;
+  --color-warning: #FFB224;
+  --color-success: #34D399;
+  --color-danger: #EF4444;
+  --color-muted: #F7F9FC;
+}
+
+body {
+  @apply bg-background-light text-foreground font-sans antialiased;
+  font-family: var(--font-sans, 'Inter', sans-serif);
+}
+
+.btn-orange {
+  @apply bg-primary text-white font-semibold rounded-lg transition focus:outline-none px-5 py-2 shadow-sm hover:bg-primary-dark;
+}
+.btn-ghost {
+  @apply bg-transparent border border-primary text-primary font-semibold rounded-lg transition px-5 py-2 hover:bg-primary hover:text-white;
+}
+.btn-cyan {
+  @apply bg-accent text-white font-semibold rounded-lg transition focus:outline-none px-5 py-2 shadow-sm hover:bg-accent;
+}
+.input-field {
+  @apply bg-background-dark text-white border border-white/10 rounded-md px-3 py-2 mt-1 mb-2 w-full focus:outline-none focus:ring-2 focus:ring-primary/40 transition;
+}
+
+/* Example: Badge classes */
+.badge-orange {
+  @apply inline-flex items-center gap-1 bg-primary/10 border border-primary/30 text-primary text-xs font-bold px-3 py-1 rounded-full uppercase;
+}
+.badge-teal {
+  @apply inline-flex items-center gap-1 bg-accent/10 border border-accent/30 text-accent text-xs font-bold px-3 py-1 rounded-full uppercase;
+}
+
+/* Animations & transitions if used (sample) */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+.animate-float-slow {
+  animation: float-slow 9s ease-in-out infinite;
+}
+@keyframes fade-slide {
+  from { opacity: 0; transform: translateY(32px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-slide {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: all 0.6s;
+}
+.animate-fade-slide.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Glow pulse animation */
+@keyframes glow-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+.animate-glow-pulse {
+  animation: glow-pulse 2s ease-in-out infinite;
+}
+
+/* Delay utilities for animations */
+.delay-100 {
+  animation-delay: 0.1s;
+}
+.delay-200 {
+  animation-delay: 0.2s;
+}
+.delay-300 {
+  animation-delay: 0.3s;
+}
+.delay-400 {
+  animation-delay: 0.4s;
+}
+.delay-500 {
+  animation-delay: 0.5s;
+}

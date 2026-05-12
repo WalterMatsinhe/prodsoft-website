@@ -1,0 +1,29 @@
+<svg width="600" height="300" viewBox="0 0 600 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Orange P-D shape left side -->
+  <g>
+    <!-- Top curve -->
+    <path d="M 100 50 Q 150 30 180 50 Q 200 65 200 90 Q 180 105 150 100 Q 120 95 100 80 Z" fill="#F36B2B"/>
+    
+    <!-- Middle curve -->
+    <path d="M 100 100 Q 80 110 90 140 L 180 140 Q 200 140 210 125 Q 220 110 210 95 Q 200 105 150 100 Q 120 95 100 100 Z" fill="#F36B2B"/>
+    
+    <!-- Bottom curve -->
+    <path d="M 100 140 L 150 140 Q 200 140 220 160 Q 230 180 210 210 Q 180 240 100 220 Z" fill="#F36B2B"/>
+  </g>
+  
+  <!-- Blue D-shape right side -->
+  <g>
+    <!-- Top curve -->
+    <path d="M 180 50 Q 240 35 280 70 Q 300 90 300 130 Q 280 160 220 180 L 180 140 Q 150 100 180 50 Z" fill="#5C7C8A"/>
+    
+    <!-- Bottom curve -->
+    <path d="M 220 180 Q 260 200 280 240 Q 300 270 270 290 Q 210 310 150 280 L 210 210 Q 240 190 220 180 Z" fill="#5C7C8A"/>
+  </g>
+  
+  <!-- Text: ProdSoft -->
+  <text x="80" y="280" font-size="48" font-weight="bold" font-family="Arial, sans-serif" fill="#F36B2B">Prod</text>
+  <text x="340" y="280" font-size="48" font-weight="bold" font-family="Arial, sans-serif" fill="#5C7C8A">Soft</text>
+  
+  <!-- Text: e serviços Lda -->
+  <text x="90" y="310" font-size="28" font-weight="bold" font-family="Arial, sans-serif" fill="#F36B2B">e serviços Lda</text>
+</svg>
