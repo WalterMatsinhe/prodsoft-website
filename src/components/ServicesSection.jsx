@@ -219,11 +219,6 @@ export default function ServicesSection() {
                     </div>
                   </div>
 
-                  <div className="space-y-4 text-base text-white/70">
-                    <p>The Company may also engage in import, export, consignment, distribution, representation, commercialization, and intermediation of goods and services related to its corporate purpose.</p>
-                    <p>The Company may acquire interests in other companies, associate with other entities, establish consortiums, joint ventures, strategic partnerships, or other lawful forms of cooperation in Mozambique or abroad, where this supports its objectives.</p>
-                    <p>The Company may also undertake any other activities permitted by law and approved by the shareholders, subject to obtaining required authorizations or licenses.</p>
-                  </div>
                 </div>
               )}
             </div>
