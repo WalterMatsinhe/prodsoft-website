@@ -32,7 +32,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-background border-t border-white/10">
+    <footer className="bg-background border-t-3 border-primary">
       <div className="max-w-7xl mx-auto px-6 py-8">
         <div className="grid gap-8 md:gap-12 mb-8 grid-cols-2 md:grid-cols-3">
           {/* Brand */}
@@ -78,7 +78,7 @@ export default function Footer() {
           ))}
         </div>
         
-        <div className="border-t border-white/10 pt-6 flex flex-col sm:flex-row sm:justify-between items-center gap-3">
+        <div className="border-t border-primary pt-6 flex flex-col sm:flex-row sm:justify-between items-center gap-3">
           <span className="text-white/40 text-xs">
             © 2026 ProdSoft. All rights reserved.
           </span>

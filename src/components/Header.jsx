@@ -59,7 +59,7 @@ export default function Header() {
       className={clsx(
         'fixed w-full z-40 transition-all duration-300  bg-background ',
         scrolled
-          ? 'py-3 bg-background backdrop-blur-md shadow-xs'
+          ? 'py-3 bg-background backdrop-blur-md shadow-xs border-b-3 border-primary'
           : 'py-5 '
       )}
     >

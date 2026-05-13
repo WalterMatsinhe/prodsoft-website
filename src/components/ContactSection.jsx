@@ -1,5 +1,5 @@
 // src/components/ContactSection.jsx
-import React, { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 const CONTACT_METHODS = [
   {
@@ -9,7 +9,7 @@ const CONTACT_METHODS = [
       </svg>
     ),
     label: 'Email us',
-    value: 'prodsoft.com',
+    value: 'prodsoftservices@gmail.com',
   },
   {
     icon: (
@@ -32,9 +32,10 @@ const CONTACT_METHODS = [
 ];
 
 export default function ContactSection() {
+  const WEB3FORMS_ACCESS_KEY = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY;
   const [visible, setVisible] = useState(false);
   const [formState, setFormState] = useState({ name: '', email: '', company: '', message: '', service: '' });
-  const [submitted, setSubmitted] = useState(false);
+  const [submitState, setSubmitState] = useState({ status: 'idle', message: '' });
   const ref = useRef(null);
 
   useEffect(() => {
@@ -46,9 +47,46 @@ export default function ContactSection() {
     return () => observer.disconnect();
   }, []);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    setSubmitted(true);
+
+    if (!WEB3FORMS_ACCESS_KEY) {
+      setSubmitState({ status: 'error', message: 'Form is not configured. Please add VITE_WEB3FORMS_ACCESS_KEY to your environment.' });
+      return;
+    }
+
+    setSubmitState({ status: 'submitting', message: '' });
+
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          access_key: WEB3FORMS_ACCESS_KEY,
+          subject: 'New Contact Request - ProdSoft Website',
+          from_name: 'ProdSoft Website Form',
+          name: formState.name,
+          email: formState.email,
+          company: formState.company,
+          service: formState.service,
+          message: formState.message,
+        }),
+      });
+
+      const data = await response.json();
+
+      if (!response.ok || !data.success) {
+        throw new Error(data.message || 'Could not send your message. Please try again.');
+      }
+
+      setSubmitState({ status: 'success', message: 'Message sent successfully!' });
+      setFormState({ name: '', email: '', company: '', message: '', service: '' });
+    } catch (error) {
+      setSubmitState({ status: 'error', message: error.message || 'Something went wrong while sending your message.' });
+    }
   };
 
   return (
@@ -85,7 +123,7 @@ export default function ContactSection() {
             {/* Trust badges */}
             <div className="mt-12 p-6 bg-primary/5 border border-primary/15 rounded-2xl">
               <p className="uppercase text-xs text-background/70 font-bold tracking-wider mb-4">Why teams choose ProdSoft</p>
-              {['No long-term contracts required', 'Free technical consultation call', 'Dedicated project manager from day 1', 'Money-back guarantee on first sprint'].map((item, i) => (
+              {['No long-term contracts required', 'Free technical consultation call', 'Dedicated project manager from day 1', 'Money-back guarantee on first sprint'].map((item) => (
                 <div key={item} className="flex items-center gap-2.5 mb-3">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F36B2B" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                     <polyline points="20 6 9 17 4 12" />
@@ -98,8 +136,8 @@ export default function ContactSection() {
 
           {/* Right: Form */}
           <div className={`animate-fade-slide delay-200 ${visible ? 'visible' : ''}`}>
-            <div className="bg-background rounded-3xl p-10 border border-white/10 shadow-xl">
-              {submitted ? (
+            <div className="bg-background rounded-3xl p-10 border-3 border-primary shadow-xl">
+              {submitState.status === 'success' ? (
                 <div className="text-center py-10">
                   <div className="w-16 h-16 rounded-full bg-primary/15 border-2 border-primary/30 flex items-center justify-center mx-auto mb-5">
                     <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F36B2B" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
@@ -181,13 +219,17 @@ export default function ContactSection() {
 
                   <button
                     type="submit"
+                    disabled={submitState.status === 'submitting'}
                     className="btn-orange w-full text-center font-bold flex items-center justify-center gap-2 py-3 text-base"
                   >
-                    Send Message
+                    {submitState.status === 'submitting' ? 'Sending...' : 'Send Message'}
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                       <line x1="22" y1="2" x2="11" y2="13" /><polygon points="22 2 15 22 11 13 2 9 22 2" />
                     </svg>
                   </button>
+                  {submitState.status === 'error' && (
+                    <p className="text-danger text-sm text-center -mt-2">{submitState.message}</p>
+                  )}
                   <p className="text-white/20 text-xs text-center">By submitting, you agree to our Privacy Policy. No spam, ever.</p>
                 </form>
               )}

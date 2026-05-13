@@ -36,7 +36,6 @@ export default function AboutSection() {
             {/* Stats Card */}
             <div className="lg:col-span-1">
               <div className="bg-gradient-to-br from-primary/5 to-primary/10 border border-primary/15 rounded-2xl p-8">
-                <h4 className="text-sm font-semibold text-primary uppercase tracking-widest mb-6">Why Choose Us</h4>
                 <ul className="space-y-4">
                   <li className="flex items-start gap-3">
                     <span className="inline-flex items-center justify-center h-6 w-6 rounded-full bg-primary/20 mt-0.5 flex-shrink-0">
@@ -44,7 +43,7 @@ export default function AboutSection() {
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M5 13l4 4L19 7"></path>
                       </svg>
                     </span>
-                    <span className="text-sm font-medium text-background">15+ years expertise</span>
+                    <span className="text-sm font-medium text-background">11+ years expertise</span>
                   </li>
                   <li className="flex items-start gap-3">
                     <span className="inline-flex items-center justify-center h-6 w-6 rounded-full bg-primary/20 mt-0.5 flex-shrink-0">
@@ -62,6 +61,38 @@ export default function AboutSection() {
                     </span>
                     <span className="text-sm font-medium text-background">Custom development</span>
                   </li>
+                  <li className="flex items-start gap-3">
+                    <span className="inline-flex items-center justify-center h-6 w-6 rounded-full bg-primary/20 mt-0.5 flex-shrink-0">
+                      <svg className="h-4 w-4 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M5 13l4 4L19 7"></path>
+                      </svg>
+                    </span>
+                    <span className="text-sm font-medium text-background">Global clients</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="inline-flex items-center justify-center h-6 w-6 rounded-full bg-primary/20 mt-0.5 flex-shrink-0">
+                      <svg className="h-4 w-4 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M5 13l4 4L19 7"></path>
+                      </svg>
+                    </span>
+                    <span className="text-sm font-medium text-background">ISO-certified processes</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="inline-flex items-center justify-center h-6 w-6 rounded-full bg-primary/20 mt-0.5 flex-shrink-0">
+                      <svg className="h-4 w-4 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M5 13l4 4L19 7"></path>
+                      </svg>
+                    </span>
+                    <span className="text-sm font-medium text-background">Agile delivery teams</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="inline-flex items-center justify-center h-6 w-6 rounded-full bg-primary/20 mt-0.5 flex-shrink-0">
+                      <svg className="h-4 w-4 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M5 13l4 4L19 7"></path>
+                      </svg>
+                    </span>
+                    <span className="text-sm font-medium text-background">24/7 support</span>
+                  </li>
                 </ul>
               </div>
             </div>
@@ -70,7 +101,7 @@ export default function AboutSection() {
       </section>
 
       {/* Mission & Vision Section */}
-      <section className="bg-background py-12">
+      <section className="bg-background py-12 border-t-3 border-b-3 border-primary">
         <div className="max-w-screen-2xl mx-auto px-6">
           {/* Section Header */}
           <div className="mb-12 text-center">

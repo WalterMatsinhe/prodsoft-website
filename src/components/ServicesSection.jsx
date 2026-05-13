@@ -109,16 +109,174 @@ export default function ServicesSection() {
   return (
     <section id="services" className="py-16 bg-white text-background">
       <div className="max-w-screen-2xl mx-auto px-6">
-        <div className="max-w-3xl mb-10">
-          <h2 className="text-4xl font-bold mb-4 text-primary">Our Services</h2>
-          <p className="text-base leading-relaxed text-secondary mb-3">
-            Here we want to express our gratitude to our clients for the trust they have placed in us. Since 1996, over one thousand Major Egyptian and international companies became our clients.
-          </p>
-          <p className="text-base leading-relaxed text-secondary">
-            We have proven our IT expertise and experience in a number of industries as well as providing IT consulting services on a number of topics.
-          </p>
-        </div>
+        <h2 className="text-4xl font-bold mb-8 text-primary text-center"><span className="text-background">Our</span> Services</h2>
+          
+          <div className="mt-16 pt-12 border-t border-primary/20">
 
+          {/* Article One */}
+          <div className="mb-12 max-w-8xl mx-auto">
+            <div className="bg-background rounded-lg p-8 border border-primary">
+              <h3 className="text-2xl font-bold text-white mb-6"><span className="text-primary">ARTICLE ONE –</span> Corporate Purpose</h3>
+              
+              <p className="text-base leading-relaxed text-white/70 mb-6">
+                The Company's main purpose is to carry out activities in the areas of information technology, software engineering, digital transformation, technology and management consulting, automation, cybersecurity, training, and related services, including but not limited to the following:
+              </p>
+
+              <div className="space-y-4 mb-6">
+                <div className="flex gap-4">
+                  <span className="font-bold text-primary min-w-fit">a)</span>
+                  <p className="text-base text-white/70">Design, development, licensing, configuration, customization, integration, implementation, maintenance, technical support, upgrading, commercialization, and assisted operation of software, applications, digital platforms, portals, enterprise systems, web and mobile systems, bulk SMS, USSD, APIs, middleware, databases, and technology solutions in general;</p>
+                </div>
+                <div className="flex gap-4">
+                  <span className="font-bold text-primary min-w-fit">b)</span>
+                  <p className="text-base text-white/70">Design, development, integration, and management of cloud-native architectures and scalable, secure, resilient, and highly available infrastructures, including public, private, hybrid, and multicloud environments such as AWS, Azure, GCP, or equivalent platforms;</p>
+                </div>
+                <div className="flex gap-4">
+                  <span className="font-bold text-primary min-w-fit">c)</span>
+                  <p className="text-base text-white/70">Design, implementation, orchestration, operation, and optimization of microservices, containers, and container platforms, including Docker, Kubernetes, service meshes, and other solutions focused on scalability, resilience, and service independence;</p>
+                </div>
+                <div className="flex gap-4">
+                  <span className="font-bold text-primary min-w-fit">d)</span>
+                  <p className="text-base text-white/70">Provision of DevOps, SRE, automation, and infrastructure-as-code services, including configuration management, automated provisioning, observability, continuous monitoring, automated remediation, release management, and optimization of development, testing, and production environments;</p>
+                </div>
+                <div className="flex gap-4">
+                  <span className="font-bold text-primary min-w-fit">e)</span>
+                  <p className="text-base text-white/70">Design, implementation, and management of CI/CD pipelines for secure, repeatable, auditable, and high-speed delivery in development, staging, testing, and production environments;</p>
+                </div>
+                <div className="flex gap-4">
+                  <span className="font-bold text-primary min-w-fit">f)</span>
+                  <p className="text-base text-white/70">Provision of information security, cybersecurity, application security (AppSec), and DevSecOps services, including SAST, DAST, SCA integration, policy-as-code, secrets management, hardening, runtime defense, vulnerability management, access control, IAM, MFA, DLP, SIEM, SOC, penetration testing, incident response, and digital resilience improvement;</p>
+                </div>
+                <div className="flex gap-4">
+                  <span className="font-bold text-primary min-w-fit">g)</span>
+                  <p className="text-base text-white/70">Analysis, design, implementation, auditing, operation, and management of IT infrastructures, networks, servers, virtualization, data centers, storage, backup, disaster recovery, business continuity, and critical environments;</p>
+                </div>
+                <div className="flex gap-4">
+                  <span className="font-bold text-primary min-w-fit">h)</span>
+                  <p className="text-base text-white/70">Consulting in digital transformation, institutional modernization, technological innovation, process automation, continuous improvement, operational optimization, digital governance, operating model design, domain registration, and maintenance;</p>
+                </div>
+                <div className="flex gap-4">
+                  <span className="font-bold text-primary min-w-fit">i)</span>
+                  <p className="text-base text-white/70">Project management services, agile delivery, PMO, Scrum, Kanban, and other iterative methodologies, including team coordination, planning, reporting, change management, and alignment with business objectives;</p>
+                </div>
+                <div className="flex gap-4">
+                  <span className="font-bold text-primary min-w-fit">j)</span>
+                  <p className="text-base text-white/70">Consulting in IT governance, corporate governance, data governance, compliance, internal audit, internal controls, risk management, business continuity, disaster recovery, fraud prevention, institutional strengthening, and organizational maturity assessment;</p>
+                </div>
+                <div className="flex gap-4">
+                  <span className="font-bold text-primary min-w-fit">k)</span>
+                  <p className="text-base text-white/70">Consulting in business intelligence, data science, analytics, data warehousing, executive dashboards, institutional reporting, decision-support systems, performance monitoring, and operational intelligence;</p>
+                </div>
+                <div className="flex gap-4">
+                  <span className="font-bold text-primary min-w-fit">l)</span>
+                  <p className="text-base text-white/70">Document management, records management, information lifecycle management, privacy, retention policies, archive digitization, and information compliance services;</p>
+                </div>
+                <div className="flex gap-4">
+                  <span className="font-bold text-primary min-w-fit">m)</span>
+                  <p className="text-base text-white/70">Implementation and operation of customer support systems, help desk, service desk, ITSM, CRM, workflow, ticketing, contact centers, and service automation;</p>
+                </div>
+                <div className="flex gap-4">
+                  <span className="font-bold text-primary min-w-fit">n)</span>
+                  <p className="text-base text-white/70">Outsourcing, managed services, technical assistance, preventive and corrective maintenance, assisted operation, and functional, application, and technology support;</p>
+                </div>
+                <div className="flex gap-4">
+                  <span className="font-bold text-primary min-w-fit">o)</span>
+                  <p className="text-base text-white/70">Training, technical and executive capacity building, workshops, mentoring, coaching, knowledge transfer, and institutional development programs;</p>
+                </div>
+                <div className="flex gap-4">
+                  <span className="font-bold text-primary min-w-fit">p)</span>
+                  <p className="text-base text-white/70">Promotion, organization, and facilitation of professional and institutional certifications, directly or through partnerships or agreements with accredited entities, where legally permitted;</p>
+                </div>
+                <div className="flex gap-4">
+                  <span className="font-bold text-primary min-w-fit">q)</span>
+                  <p className="text-base text-white/70">Sale, resale, import, export, representation, distribution, installation, and support of software, hardware, IT equipment, telecom equipment, licenses, subscriptions, digital solutions, accessories, technological consumables, stationery services, printing, graphic design, and internet café services;</p>
+                </div>
+                <div className="flex gap-4">
+                  <span className="font-bold text-primary min-w-fit">r)</span>
+                  <p className="text-base text-white/70">Commercial and technical representation of brands, manufacturers, developers, integrators, operators, certification entities, and local or foreign technology partners;</p>
+                </div>
+                <div className="flex gap-4">
+                  <span className="font-bold text-primary min-w-fit">s)</span>
+                  <p className="text-base text-white/70">Installation, maintenance, and technical support of telecommunications equipment and satellite television reception systems;</p>
+                </div>
+                <div className="flex gap-4">
+                  <span className="font-bold text-primary min-w-fit">t)</span>
+                  <p className="text-base text-white/70">Sale of recharges, subscriptions, and activation of satellite television services, including providers such as ZAP and DStv, including related commercial intermediation and collection services;</p>
+                </div>
+                <div className="flex gap-4">
+                  <span className="font-bold text-primary min-w-fit">u)</span>
+                  <p className="text-base text-white/70">Participation in public or private projects in sectors such as public administration, social protection, finance, insurance, banking, health, education, telecommunications, energy, industry, logistics, extractive industries, and other economic sectors;</p>
+                </div>
+                <div className="flex gap-4">
+                  <span className="font-bold text-primary min-w-fit">v)</span>
+                  <p className="text-base text-white/70">Any other complementary, accessory, subsidiary, or related activities legally permitted.</p>
+                </div>
+              </div>
+
+              <div className="space-y-4 text-base text-white/70">
+                <p>The Company may also engage in import, export, consignment, distribution, representation, commercialization, and intermediation of goods and services related to its corporate purpose.</p>
+                <p>The Company may acquire interests in other companies, associate with other entities, establish consortiums, joint ventures, strategic partnerships, or other lawful forms of cooperation in Mozambique or abroad, where this supports its objectives.</p>
+                <p>The Company may also undertake any other activities permitted by law and approved by the shareholders, subject to obtaining required authorizations or licenses.</p>
+              </div>
+            </div>
+          </div>
+
+          {/* Article TWO */}
+          <div className="mb-12 max-w-8xl mx-auto">
+            <div className="bg-background rounded-lg p-8 border-3 border-primary">
+              <h3 className="text-2xl font-bold text-white mb-6"><span className="text-primary">ARTICLE TWO –</span> Share Capital</h3>
+              
+              <p className="text-base leading-relaxed text-white/70 mb-6">
+                The share capital, fully subscribed in cash by the shareholders, is <span className="font-bold text-primary">500,000 MT (five hundred thousand Meticais)</span>, divided as follows:
+              </p>
+
+              <div className="grid md:grid-cols-2 gap-6 mb-6">
+                <div className="bg-white rounded-lg p-6 border-2 border-primary">
+                  <p className="text-base font-semibold text-background mb-2">a) LIDIA ARTUR MUNGUAMBE</p>
+                  <p className="text-base text-white/70">250,000 MT, representing <span className="font-bold text-primary">50%</span> of the share capital</p>
+                </div>
+                <div className="bg-white rounded-lg p-6 border-2 border-primary">
+                  <p className="text-base font-semibold text-background mb-2">b) SARMENTO JOAO MATSINHE</p>
+                  <p className="text-base text-white/70">250,000 MT, representing <span className="font-bold text-primary">50%</span> of the share capital</p>
+                </div>
+              </div>
+
+              <div className="space-y-4 text-base text-white/70">
+                <p>The share capital may be increased or reduced by resolution of the shareholders in accordance with the law.</p>
+                <p>Unless otherwise resolved under the law and these Articles, shareholders have pre-emptive rights in capital increases in proportion to their holdings.</p>
+              </div>
+            </div>
+          </div>
+
+          {/* Article Three */}
+          <div className="mb-12 max-w-8xl mx-auto">
+            <div className="bg-background rounded-lg p-8 border-3 border-primary">
+              <h3 className="text-2xl font-bold text-white mb-6"><span className="text-primary">ARTICLE THREE –</span> Division, Transfer, Assignment, and Encumbrance of Shares</h3>
+              
+              <div className="space-y-4 text-base text-white/70">
+                <p>The total or partial transfer of shares between shareholders is free, except where mandatory law provides otherwise.</p>
+                <p>Transfer of shares to third parties outside the Company requires prior approval of the general meeting.</p>
+                <p>In the event of transfer to third parties, shareholders have pre-emptive rights in proportion to their holdings, unless expressly waived.</p>
+                <p>A shareholder wishing to transfer shares must notify the Company and the other shareholders in writing, stating the proposed buyer, price, and conditions.</p>
+                <p>The other shareholders must exercise their pre-emptive rights within the applicable legal period or within the period stated in the notice.</p>
+                <p>Any pledge, guarantee, charge, or encumbrance over shares also requires prior approval of the general meeting, unless otherwise provided by law.</p>
+              </div>
+            </div>
+          </div>
+
+          {/* Article FOUR */}
+          <div className="mb-12 max-w-8xl mx-auto">
+            <div className="bg-background rounded-lg p-8 border-3 border-primary">
+              <h3 className="text-2xl font-bold text-white mb-6"><span className="text-primary">ARTICLE FOUR –</span> Additional Contributions, Ancillary Contributions, and Shareholder Loans</h3>
+              
+              <div className="space-y-4 text-base text-white/70">
+                <p>Additional capital contributions are not mandatory unless expressly approved by the shareholders according to law.</p>
+                <p>Shareholders may grant loans to the Company under terms agreed in the general meeting or separate document.</p>
+                <p>Additional ancillary contributions, whether paid or unpaid, may also be agreed, provided they are approved by shareholder resolution and legally permitted.</p>
+              </div>
+            </div>
+          </div>
+        </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
           {services.map(({ name, icon: Icon }) => (
             <div 

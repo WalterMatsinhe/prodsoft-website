@@ -44,7 +44,7 @@ export default function PricingSection() {
   };
 
   return (
-    <section id="pricing" className="py-14 bg-background">
+    <section id="pricing" className="py-14 bg-background border-t-3 border-b-3 border-primary">
       <div className="max-w-screen-2xl mx-auto px-6">
         {/* Header */}
         <div className="mb-10 text-center">
