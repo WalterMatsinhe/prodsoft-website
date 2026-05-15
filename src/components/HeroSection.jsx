@@ -9,7 +9,16 @@ const STATS = [
   { value: '409 M', label: 'EGP Revenue in 2018' },
 ];
 
-const TRUSTED_BY = ['Stripe', 'Notion', 'Linear', 'Vercel', 'Figma', 'Loom', 'Retool', 'Segment'];
+const TRUSTED_BY = [
+  'Telecommunications',
+  'Banking',
+  'Insurance',
+  'Energy',
+  'Construction',
+  'Manufacturing',
+  'Retail',
+  'Logistics'
+];
 
 function HeroSection() {
   const [visible, setVisible] = useState(false);
@@ -120,7 +129,7 @@ function HeroSection() {
         </div>
         {/* Trusted by */}
         <div className={`text-center mt-10 animate-fade-slide delay-500 ${visible ? 'visible' : ''}`}>
-          <p className="text-background/40 text-xs font-medium uppercase tracking-wide mb-4">Trusted by teams at</p>
+          <p className="text-background/40 text-xs font-medium uppercase tracking-wide mb-4">Trusted by </p>
           <div className="flex flex-wrap gap-6 justify-center items-center">
             {TRUSTED_BY.map((name) => (
               <span

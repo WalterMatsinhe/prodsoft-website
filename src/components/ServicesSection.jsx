@@ -103,9 +103,9 @@ export default function ServicesSection() {
           
           <div className="mt-16 pt-12 border-t border-primary/20">
 
-          {/* Article One */}
+          {/* Articles*/}
           <div className="mb-12 max-w-8xl mx-auto">
-            <div className="bg-background rounded-lg p-8 border border-primary">
+            <div className="bg-background rounded-lg p-4 border border-primary">
               <button
                 onClick={() => setExpandArticleOne(!expandArticleOne)}
                 className="w-full text-left flex items-center justify-between hover:opacity-80 transition-opacity mb-6"
@@ -218,7 +218,6 @@ export default function ServicesSection() {
                       <p className="text-base text-white/70">Any other complementary, accessory, subsidiary, or related activities legally permitted.</p>
                     </div>
                   </div>
-
                 </div>
               )}
             </div>

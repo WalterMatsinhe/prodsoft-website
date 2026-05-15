@@ -1,5 +1,6 @@
 // src/components/ContactSection.jsx
 import { useEffect, useRef, useState } from 'react';
+import prodSoftLogo from '../assets/ProdSoft.svg';
 
 const CONTACT_METHODS = [
   {
@@ -9,7 +10,7 @@ const CONTACT_METHODS = [
       </svg>
     ),
     label: 'Email us',
-    value: 'prodsoftservices@gmail.com',
+    value: ' info@prodsoft.co.mz',
   },
   {
     icon: (
@@ -149,7 +150,10 @@ export default function ContactSection() {
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="flex flex-col gap-5">
-                  <h3 className="font-bold text-lg text-white mb-1">Contact <span className='text-primary'>us</span></h3>
+                  <div className="flex justify-left -mt-4 border-b-3 border-primary">
+                    <img src={prodSoftLogo} alt="ProdSoft" className="h-35 w-auto" loading="lazy" />
+                  </div>
+                  
                   <p className="text-white/50 text-sm font-sans -mt-2">Free consultation, no commitment.</p>
 
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
