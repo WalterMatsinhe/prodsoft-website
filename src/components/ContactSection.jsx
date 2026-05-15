@@ -1,6 +1,6 @@
 // src/components/ContactSection.jsx
 import { useEffect, useRef, useState } from 'react';
-import prodSoftLogo from '../assets/ProdSoft.svg';
+import prodSoftLogo from '../assets/Prodsoft.svg';
 
 const CONTACT_METHODS = [
   {
