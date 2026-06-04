@@ -120,7 +120,7 @@ function HeroSection() {
           </div>
         </div>
         {/* Stats row */}
-        <div className={`grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-px max-w-4xl mx-auto mt-12 rounded-2xl overflow-hidden bg-background/10 border border-background/10 animate-fade-slide delay-400 ${visible ? 'visible' : ''}`}>
+        <div className={`grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-px max-w-4xl mx-auto mt-12 rounded-2xl overflow-hidden bg-background/10 border border-background/10 animate-fade-slide delay-400 ${visible ? 'visible' : ''}`}>
           {STATS.map((stat, i) => (
             <div key={i} className="bg-white text-center py-6 px-5">
               <div className="font-extrabold text-3xl text-primary tracking-tight leading-tight font-sans">{stat.value}</div>
