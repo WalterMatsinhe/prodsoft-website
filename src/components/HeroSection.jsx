@@ -2,11 +2,12 @@
 import { useEffect, useState } from 'react';
 
 const STATS = [
-  { value: '25', label: 'Partnerships' },
-  { value: '35', label: 'Industries' },
-  { value: '1200', label: 'Clients' },
-  { value: '50', label: 'Solutions and Services' },
-  { value: '409 M', label: 'EGP Revenue in 2018' },
+  { value: '16', label: 'Partnerships' },
+  { value: '7', label: 'Industries' },
+  { value: '11', label: 'Clients' },
+  { value: '22', label: 'Solutions and Services' },
+  { value: '1 M', label: 'MZN Revenue in 2018' },
+  { value: '20', label: 'Team Members' },
 ];
 
 const TRUSTED_BY = [
