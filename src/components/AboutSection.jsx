@@ -22,7 +22,7 @@ export default function AboutSection() {
               <div>
                 <h3 className="text-xl font-semibold text-background mb-4">Our Foundation</h3>
                 <p className="text-base text-secondary leading-relaxed">
-                  ProdSoft e Serviços was formally established in June 2015 with the objective of providing consultancy and technology solutions in the field of information technology. The company is made up of specialists in systems analysis and development, as well as software engineers with more than 15 years of professional experience, including expertise in Academic Management Systems and Banking Systems.
+                  ProdSoft and Services was formally established in June 2015 with the objective of providing consultancy and technology solutions in the field of information technology. The company is made up of specialists in systems analysis and development, as well as software engineers with more than 11 years of professional experience, including expertise in Academic Management Systems and Banking Systems.
                 </p>
               </div>
               <div>
