@@ -19,16 +19,16 @@ export default function AboutSection() {
           <div className="grid lg:grid-cols-3 gap-10 mb-16">
             {/* Story Content */}
             <div className="lg:col-span-2 space-y-6">
-              <div>
-                <h3 className="text-xl font-semibold text-background mb-4">Our Foundation</h3>
-                <p className="text-base text-secondary leading-relaxed">
-                  ProdSoft and Services was formally established in June 2015 with the objective of providing consultancy and technology solutions in the field of information technology. The company is made up of specialists in systems analysis and development, as well as software engineers with more than 11 years of professional experience, including expertise in Academic Management Systems and Banking Systems.
+                 <p className="text-base text-secondary leading-relaxed">
+                  Prodsoft Lda is a Mozambican technology company specializing in software engineering, digital transformation, cloud solutions, cybersecurity, IT consulting, and managed technology services. Established with the purpose of enabling organizations to accelerate innovation and improve operational performance, Prodsoft delivers end-to-end technology solutions that empower businesses, governments, and institutions to thrive in the digital economy.
+                  We combine deep technical expertise, industry best practices, and a client-centric approach to design, implement, and manage secure, scalable, and resilient digital solutions. Our multidisciplinary team works closely with clients to transform business challenges into sustainable opportunities through technology.
+                  Headquartered in Maputo, Mozambique, Prodsoft serves organizations across public and private sectors and is strategically positioned to deliver services throughout Mozambique and internationally through partnerships and collaborative ecosystems
+
                 </p>
-              </div>
               <div>
-                <h3 className="text-xl font-semibold text-background mb-4">Our Approach</h3>
+                <h3 className="text-xl font-semibold text-background "><span className="text-primary">Our</span> Foundation</h3>
                 <p className="text-base text-secondary leading-relaxed">
-                  Our team is capable of transforming client ideas into valuable software products that help create growth and efficiency in their businesses and activities. Our focus is to implement modern technology solutions that improve efficiency and enhance the quality of services delivered to our clients.
+                  Founded in June 2015, Prodsoft was established on the belief that technology should be a catalyst for sustainable growth, operational excellence, and social progress. The company was set up to bridge the gap between business needs and technological capabilities by providing innovative, secure and practical solutions that generate a measurable impact.
                 </p>
               </div>
             </div>
@@ -97,6 +97,130 @@ export default function AboutSection() {
               </div>
             </div>
           </div>
+
+          {/* Core Pillars Section - Full Width */}
+          <div className="mt-6">
+            <h3 className="text-3xl font-semibold text-background mb-8"><span className="text-primary">Our</span> Core Values</h3>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6 md:gap-8">
+              <div className="border-l-4 border-primary pl-6 py-4">
+                <h4 className="font-semibold text-background mb-2 text-base">Innovation</h4>
+                <p className="text-sm text-secondary leading-relaxed">Exploring emerging technologies and modern practices.</p>
+              </div>
+              <div className="border-l-4 border-primary pl-6 py-4">
+                <h4 className="font-semibold text-background mb-2 text-base">Excellence</h4>
+                <p className="text-sm text-secondary leading-relaxed">Meeting international standards and exceeding expectations.</p>
+              </div>
+              <div className="border-l-4 border-primary pl-6 py-4">
+                <h4 className="font-semibold text-background mb-2 text-base">Integrity</h4>
+                <p className="text-sm text-secondary leading-relaxed">Conducting business ethically and transparently.</p>
+              </div>
+              <div className="border-l-4 border-primary pl-6 py-4">
+                <h4 className="font-semibold text-background mb-2 text-base">Partnership</h4>
+                <p className="text-sm text-secondary leading-relaxed">Building relationships on trust and collaboration.</p>
+              </div>
+              <div className="border-l-4 border-primary pl-6 py-4">
+                <h4 className="font-semibold text-background mb-2 text-base">Impact</h4>
+                <p className="text-sm text-secondary leading-relaxed">Strengthening institutions and creating sustainable value.</p>
+              </div>
+            </div>
+          </div>
+
+          {/* Our Approach Section - Full Width */}
+          <div className="mt-8">
+            <h3 className="text-3xl font-semibold text-background mb-8"><span className="text-primary">Our</span> Approach</h3>
+            <p className="text-base text-secondary leading-relaxed mb-8 max-w-4xl">
+              We transform our clients' ideas into valuable software products that help create growth and efficiency in their businesses and activities. We focus on implementing modern technological solutions to improve efficiency and enhance the quality of the services we deliver.
+            </p>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6 md:gap-8">
+              <div className="border-l-4 border-background pl-6 py-4">
+                <div className="flex items-center gap-3 mb-2">
+                  <div className="w-10 h-10 rounded-lg bg-primary/20 flex items-center justify-center flex-shrink-0">
+                    <svg className="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12a9 9 0 11-18 0 9 9 0 0118 0m-5.364 5.364l-.707.707M9 12a3 3 0 106 0 3 3 0 00-6 0z"></path>
+                    </svg>
+                  </div>
+                  <h4 className="font-semibold text-background text-base">Understand</h4>
+                </div>
+                <p className="text-sm text-secondary leading-relaxed">Strategic objectives and challenges.</p>
+              </div>
+              <div className="border-l-4 border-background pl-6 py-4">
+                <div className="flex items-center gap-3 mb-2">
+                  <div className="w-10 h-10 rounded-lg bg-primary/20 flex items-center justify-center flex-shrink-0">
+                    <svg className="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"></path>
+                    </svg>
+                  </div>
+                  <h4 className="font-semibold text-background text-base">Design</h4>
+                </div>
+                <p className="text-sm text-secondary leading-relaxed">Practical and secure solutions.</p>
+              </div>
+              <div className="border-l-4 border-background pl-6 py-4">
+                <div className="flex items-center gap-3 mb-2">
+                  <div className="w-10 h-10 rounded-lg bg-primary/20 flex items-center justify-center flex-shrink-0">
+                    <svg className="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                    </svg>
+                  </div>
+                  <h4 className="font-semibold text-background text-base">Build</h4>
+                </div>
+                <p className="text-sm text-secondary leading-relaxed">Modern architectures and agile execution.</p>
+              </div>
+              <div className="border-l-4 border-background pl-6 py-4">
+                <div className="flex items-center gap-3 mb-2">
+                  <div className="w-10 h-10 rounded-lg bg-primary/20 flex items-center justify-center flex-shrink-0">
+                    <svg className="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                  </div>
+                  <h4 className="font-semibold text-background text-base">Enable</h4>
+                </div>
+                <p className="text-sm text-secondary leading-relaxed">Knowledge and long-term success.</p>
+              </div>
+              <div className="border-l-4 border-background pl-6 py-4">
+                <div className="flex items-center gap-3 mb-2">
+                  <div className="w-10 h-10 rounded-lg bg-primary/20 flex items-center justify-center flex-shrink-0">
+                    <svg className="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                    </svg>
+                  </div>
+                  <h4 className="font-semibold text-background text-base">Support</h4>
+                </div>
+                <p className="text-sm text-secondary leading-relaxed">Ongoing support and improvement.</p>
+              </div>
+            </div>
+          </div>
+
+          {/* Service Delivery Methodology Section - Full Width */}
+          <div className="mt-8">
+            <h3 className="text-3xl font-semibold text-background mb-8"><span className="text-primary">Service Delivery</span> Methodology</h3>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+              <div className="relative border-t-4 border-primary bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow">
+                <div className="absolute -top-4 -left-2 w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold text-sm">1</div>
+                <h4 className="font-semibold text-background mb-2 text-base">Discover</h4>
+                <p className="text-sm text-secondary leading-relaxed">Assessment and requirements analysis.</p>
+              </div>
+              <div className="relative border-t-4 border-primary bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow">
+                <div className="absolute -top-4 -left-2 w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold text-sm">2</div>
+                <h4 className="font-semibold text-background mb-2 text-base">Plan</h4>
+                <p className="text-sm text-secondary leading-relaxed">Strategy and implementation roadmap.</p>
+              </div>
+              <div className="relative border-t-4 border-primary bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow">
+                <div className="absolute -top-4 -left-2 w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold text-sm">3</div>
+                <h4 className="font-semibold text-background mb-2 text-base">Implement</h4>
+                <p className="text-sm text-secondary leading-relaxed">Agile execution and deployment.</p>
+              </div>
+              <div className="relative border-t-4 border-primary bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow">
+                <div className="absolute -top-4 -left-2 w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold text-sm">4</div>
+                <h4 className="font-semibold text-background mb-2 text-base">Optimize</h4>
+                <p className="text-sm text-secondary leading-relaxed">Monitoring and improvement.</p>
+              </div>
+              <div className="relative border-t-4 border-primary bg-white rounded-lg p-6 shadow-sm hover:shadow-md transition-shadow">
+                <div className="absolute -top-4 -left-2 w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold text-sm">5</div>
+                <h4 className="font-semibold text-background mb-2 text-base">Support</h4>
+                <p className="text-sm text-secondary leading-relaxed">Managed services and maintenance.</p>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -127,8 +251,7 @@ export default function AboutSection() {
                   <h3 className="text-xl font-bold text-white pt-1">Our Mission</h3>
                 </div>
                 <p className="text-white/70 text-sm leading-relaxed">
-                  To deliver superior services that continuously meet or exceed customer expectations through exceptional customer care, innovative technology, and professional service solutions. We grow through creativity, simplicity, and trust while integrating honesty, integrity, and strong business ethics into every aspect of our operations.
-                </p>
+                  To design, deliver, and support innovative, secure, and scalable technology solutions that enable organizations to achieve operational excellence, accelerate digital transformation, and create sustainable value through expertise, collaboration, and continuous innovation.</p>
               </div>
             </div>
 
@@ -147,8 +270,7 @@ export default function AboutSection() {
                   </div>
                   <h3 className="text-xl font-bold text-white pt-1">Our Vision</h3>
                 </div>
-                <p className="text-white/70 text-sm leading-relaxed">
-                  To become the partner of choice in delivering world-class technology solutions and professional services that empower businesses to thrive in the digital age. We envision a future where organizations leverage cutting-edge technology and strategic innovation to achieve sustainable growth, operational excellence, and competitive advantage in their respective industries.
+                <p className="text-white/70 text-sm leading-relaxed">To become the trusted partner of choice for digital transformation, software engineering, and technology innovation by delivering world-class solutions that empower organizations to thrive in a connected digital future.
                 </p>
               </div>
             </div>

@@ -10,15 +10,20 @@ const STATS = [
   { value: '20', label: 'Team Members' },
 ];
 
-const TRUSTED_BY = [
-  'Telecommunications',
-  'Banking',
+const INDUSTRIES = [
+  'Government and Public Administration',
+  'Social Protection and Development Programs',
+  'Banking and Financial Services',
   'Insurance',
-  'Energy',
-  'Construction',
-  'Manufacturing',
-  'Retail',
-  'Logistics'
+  'Telecommunications',
+  'Healthcare',
+  'Education',
+  'Energy and Utilities',
+  'Industry and Manufacturing',
+  'Logistics and Transportation',
+  'Extractive Industries',
+  'Small and Medium Enterprises',
+  'International Development Organizations and NGOs'
 ];
 
 function HeroSection() {
@@ -130,12 +135,12 @@ function HeroSection() {
         </div>
         {/* Trusted by */}
         <div className={`text-center mt-10 animate-fade-slide delay-500 ${visible ? 'visible' : ''}`}>
-          <p className="text-background/40 text-xs font-medium uppercase tracking-wide mb-4">Trusted by </p>
-          <div className="flex flex-wrap gap-6 justify-center items-center">
-            {TRUSTED_BY.map((name) => (
+          <p className="text-background text-xs font-medium uppercase tracking-wide mb-4">Industries We Serve: </p>
+          <div className="flex flex-wrap gap-3 justify-center items-center">
+            {INDUSTRIES.map((name) => (
               <span
                 key={name}
-                className="text-background/30 text-base font-bold tracking-tight font-sans transition-colors cursor-default hover:text-background/70"
+                className="text-background/30 text-base font-bold tracking-tight font-sans transition-colors cursor-default hover:text-primary"
               >
                 {name}
               </span>

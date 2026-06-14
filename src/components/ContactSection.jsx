@@ -101,7 +101,7 @@ export default function ContactSection() {
               <span className="text-primary text-xs font-semibold tracking-wider uppercase">Get in Touch</span>
             </div>
             <h2 className="font-extrabold text-3xl md:text-4xl text-background tracking-tight leading-tight mb-4">
-              Let&apos;s build something great together
+              <span className="text-primary">Empowering</span> Digital Transformation Through<span className="text-primary"> Innovation,</span> and <span className="text-primary">Trust</span>.
             </h2>
             <p className="text-background/85 text-base font-sans leading-relaxed mb-10">
               Tell us about your project and we&apos;ll get back to you with a tailored proposal within one business day.

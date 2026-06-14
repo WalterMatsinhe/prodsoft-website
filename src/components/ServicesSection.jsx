@@ -6,253 +6,192 @@ export default function ServicesSection() {
   const [expandArticleOne, setExpandArticleOne] = useState(false);
 
   const serviceDetails = {
-    'Business Solutions': {
-      title: 'Business Solutions',
-      description: 'Comprehensive business software solutions tailored to your organization\'s needs.',
+    'Software Engineering': {
+      title: 'Software Engineering and Application Development',
+      description: 'Custom software solutions tailored to your business needs.',
       features: [
+        'Enterprise software development',
+        'Web and mobile applications',
+        'Bulk SMS and USSD solutions',
+        'Systems integration and APIs',
+        'Manufacturing execution systems (MES)',
         'Enterprise Resource Planning (ERP)',
-        'Customer Relationship Management (CRM)',
-        'Business Intelligence & Analytics',
-        'Workflow Automation',
-        'Custom Business Applications'
+        'IoT solutions',
+        'Custom software solutions',
+        'Platform development and modernization',
+        'Software maintenance and support'
       ]
     },
     'Cloud Solutions': {
-      title: 'Cloud Solutions',
-      description: 'Scalable and secure cloud infrastructure and services for modern businesses.',
+      title: 'Cloud and Infrastructure Solutions',
+      description: 'Scalable and secure cloud infrastructure for modern businesses.',
       features: [
-        'Cloud Migration Services',
-        'Infrastructure as a Service (IaaS)',
-        'Platform as a Service (PaaS)',
-        'Cloud Storage & Backup',
-        'Cloud Security & Compliance'
+        'Cloud strategy and migration',
+        'Public, private, and hybrid cloud solutions',
+        'Cloud-native architectures',
+        'Containerization and Kubernetes platforms',
+        'Infrastructure automation',
+        'Disaster recovery and business continuity solutions'
       ]
     },
-    'Consulting & Professional Services': {
-      title: 'Consulting & Professional Services',
-      description: 'Expert IT consulting to guide your digital transformation journey.',
+    'DevOps': {
+      title: 'DevOps and Platform Engineering',
+      description: 'Continuous integration and deployment solutions.',
       features: [
-        'Strategic IT Planning',
-        'Digital Transformation Consulting',
-        'Technology Assessment',
-        'Business Process Optimization',
-        'Implementation Support'
+        'CI/CD implementation',
+        'Infrastructure as Code',
+        'Configuration management',
+        'Continuous monitoring and observability',
+        'Release management',
+        'Site Reliability Engineering (SRE)'
       ]
     },
-    'Hardware Services': {
-      title: 'Hardware Services',
-      description: 'Comprehensive hardware solutions and support services.',
+    'Cybersecurity': {
+      title: 'Cybersecurity Services',
+      description: 'Advanced security solutions to protect your business.',
       features: [
-        'Hardware Procurement',
-        'System Integration',
-        'Network Infrastructure Setup',
-        'Maintenance & Support',
-        'Hardware Upgrades & Replacements'
+        'Information security consulting',
+        'Security assessments and audits',
+        'DevSecOps implementation',
+        'Vulnerability management',
+        'Identity and Access Management',
+        'Security Operations Center support',
+        'Incident response and resilience planning',
+        'Application security services'
       ]
     },
-    'IT Security Solutions': {
-      title: 'IT Security Solutions',
-      description: 'Advanced security solutions to protect your business from cyber threats.',
+    'Digital Transformation': {
+      title: 'Digital Transformation Consulting',
+      description: 'Strategic guidance for your digital transformation journey.',
       features: [
-        'Network Security',
-        'Data Protection & Encryption',
-        'Vulnerability Assessment',
-        'Security Compliance Management',
-        '24/7 Security Monitoring'
+        'Digital transformation strategy',
+        'Business process automation',
+        'Operational optimization',
+        'Technology modernization',
+        'Change management',
+        'Governance and institutional strengthening'
       ]
     },
-    'Outsourcing Services': {
-      title: 'Outsourcing Services',
-      description: 'Dedicated outsourcing services to optimize your operations.',
+    'Data Intelligence': {
+      title: 'Data and Business Intelligence',
+      description: 'Data analytics and intelligence solutions for better decisions.',
       features: [
-        'IT Operations Management',
-        'Help Desk & Support Services',
-        'Application Management',
-        'Infrastructure Management',
-        'Staff Augmentation'
+        'Data analytics and reporting',
+        'Business intelligence solutions',
+        'Executive dashboards',
+        'Data warehousing',
+        'Performance monitoring systems',
+        'Decision support systems'
       ]
     },
-    'Printing Solutions': {
-      title: 'Printing Solutions',
-      description: 'Managed printing services and solutions for your enterprise.',
+    'Managed Services': {
+      title: 'Managed Services and Outsourcing',
+      description: 'Dedicated managed services to optimize your operations.',
       features: [
-        'Managed Print Services',
-        'Document Management',
-        'Printing Infrastructure Setup',
-        'Consumables Management',
-        'Print Security Solutions'
+        'IT managed services',
+        'Technical support services',
+        'Application management services',
+        'Helpdesk and Service Desk solutions',
+        'Infrastructure support and maintenance',
+        'Operational support services'
       ]
     },
-    'Deployment & Integration': {
-      title: 'Deployment & Integration',
-      description: 'Seamless deployment and integration of your technology solutions.',
+    'IT Governance': {
+      title: 'Risk Management, Compliance and Governance',
+      description: 'Build a resilient, accountable, and sustainable organization with our expert risk, compliance, and governance solutions.\n We help businesses identify, assess, and mitigate risks, strengthen internal controls, ensure regulatory compliance, and implement effective governance frameworks.',
       features: [
-        'System Deployment',
-        'Software Installation & Configuration',
-        'API Integration',
-        'Legacy System Integration',
-        'Post-Deployment Support'
+        'Enterprise Risk Management (ERM)',
+        'Regulatory Compliance and Advisory',
+        'Corporate Governance Frameworks',
+        'Internal Control Assessments',
+        'Business Continuity Planning (BCP)',
+        'Disaster Recovery Planning (DRP)',
+        'Policy and Procedure Development',
+        'Organizational Maturity Assessments',
+        'Risk and Compliance Audits',
+        'Governance, Risk, and Compliance (GRC) Solutions'
+      ]
+    },
+    'Training': {
+      title: 'Training and Capacity Building',
+      description: 'Technical training and professional development programs.',
+      features: [
+        'Technical training programs',
+        'Executive workshops',
+        'Knowledge transfer services',
+        'Mentoring and coaching',
+        'Professional development programs',
+        'Institutional capacity building'
+      ]
+    },
+    'Technology Supply': {
+      title: 'Technology Supply and Professional Services',
+      description: 'Technology solutions and professional services delivery.',
+      features: [
+        'Software licensing',
+        'Hardware and technology solutions',
+        'Telecommunications equipment services',
+        'Installation and maintenance services',
+        'Technical consulting services',
+        'Technology representation and partnerships'
       ]
     }
   };
 
   return (
-    <section id="services" className="py-16 bg-white text-background">
+    <section id="services" className="py-10 bg-white text-background">
       <div className="max-w-screen-2xl mx-auto px-6">
-        <h2 className="text-4xl font-bold mb-8 text-primary text-center"><span className="text-background">Our</span> Services</h2>
-          
-          <div className="mt-16 pt-12 border-t border-primary/20">
-
-          {/* Articles*/}
-          <div className="mb-12 max-w-8xl mx-auto">
-            <div className="bg-background rounded-lg p-4 border border-primary">
-              <button
-                onClick={() => setExpandArticleOne(!expandArticleOne)}
-                className="w-full text-left flex items-center justify-between hover:opacity-80 transition-opacity mb-6"
-              >
-                <h3 className="text-2xl font-bold text-white">Corporate Purpose :</h3>
-                <div className="flex flex-col items-center justify-center gap-1">
-                  <div className="inline-flex items-center justify-center w-8 h-8 rounded-full border-2 border-primary animate-bounce">
-                    <svg
-                      className={`w-5 h-5 text-primary transition-transform duration-300 ${expandArticleOne ? 'rotate-180' : ''}`}
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
-                    </svg>
-                  </div>
-                  <span className="text-xs text-primary font-semibold">Click here</span>
-                </div>
-              </button>
-              
-              {expandArticleOne && (
-                <div className="article-scroll relative max-h-[54vh] overflow-y-auto rounded-2xl border border-white/10 bg-white/3 p-5 pr-3 space-y-4 scroll-smooth shadow-inner shadow-black/10">
-                  <div className="space-y-4 mb-6">
-                    <div className="flex gap-4">
-                      <span className="font-bold text-primary min-w-fit">a)</span>
-                      <p className="text-base text-white/70">Design, development, licensing, configuration, customization, integration, implementation, maintenance, technical support, upgrading, commercialization, and assisted operation of software, applications, digital platforms, portals, enterprise systems, web and mobile systems, bulk SMS, USSD, APIs, middleware, databases, and technology solutions in general;</p>
-                    </div>
-                    <div className="flex gap-4">
-                      <span className="font-bold text-primary min-w-fit">b)</span>
-                      <p className="text-base text-white/70">Design, development, integration, and management of cloud-native architectures and scalable, secure, resilient, and highly available infrastructures, including public, private, hybrid, and multicloud environments such as AWS, Azure, GCP, or equivalent platforms;</p>
-                    </div>
-                    <div className="flex gap-4">
-                      <span className="font-bold text-primary min-w-fit">c)</span>
-                      <p className="text-base text-white/70">Design, implementation, orchestration, operation, and optimization of microservices, containers, and container platforms, including Docker, Kubernetes, service meshes, and other solutions focused on scalability, resilience, and service independence;</p>
-                    </div>
-                    <div className="flex gap-4">
-                      <span className="font-bold text-primary min-w-fit">d)</span>
-                      <p className="text-base text-white/70">Provision of DevOps, SRE, automation, and infrastructure-as-code services, including configuration management, automated provisioning, observability, continuous monitoring, automated remediation, release management, and optimization of development, testing, and production environments;</p>
-                    </div>
-                    <div className="flex gap-4">
-                      <span className="font-bold text-primary min-w-fit">e)</span>
-                      <p className="text-base text-white/70">Design, implementation, and management of CI/CD pipelines for secure, repeatable, auditable, and high-speed delivery in development, staging, testing, and production environments;</p>
-                    </div>
-                    <div className="flex gap-4">
-                      <span className="font-bold text-primary min-w-fit">f)</span>
-                      <p className="text-base text-white/70">Provision of information security, cybersecurity, application security (AppSec), and DevSecOps services, including SAST, DAST, SCA integration, policy-as-code, secrets management, hardening, runtime defense, vulnerability management, access control, IAM, MFA, DLP, SIEM, SOC, penetration testing, incident response, and digital resilience improvement;</p>
-                    </div>
-                    <div className="flex gap-4">
-                      <span className="font-bold text-primary min-w-fit">g)</span>
-                      <p className="text-base text-white/70">Analysis, design, implementation, auditing, operation, and management of IT infrastructures, networks, servers, virtualization, data centers, storage, backup, disaster recovery, business continuity, and critical environments;</p>
-                    </div>
-                    <div className="flex gap-4">
-                      <span className="font-bold text-primary min-w-fit">h)</span>
-                      <p className="text-base text-white/70">Consulting in digital transformation, institutional modernization, technological innovation, process automation, continuous improvement, operational optimization, digital governance, operating model design, domain registration, and maintenance;</p>
-                    </div>
-                    <div className="flex gap-4">
-                      <span className="font-bold text-primary min-w-fit">i)</span>
-                      <p className="text-base text-white/70">Project management services, agile delivery, PMO, Scrum, Kanban, and other iterative methodologies, including team coordination, planning, reporting, change management, and alignment with business objectives;</p>
-                    </div>
-                    <div className="flex gap-4">
-                      <span className="font-bold text-primary min-w-fit">j)</span>
-                      <p className="text-base text-white/70">Consulting in IT governance, corporate governance, data governance, compliance, internal audit, internal controls, risk management, business continuity, disaster recovery, fraud prevention, institutional strengthening, and organizational maturity assessment;</p>
-                    </div>
-                    <div className="flex gap-4">
-                      <span className="font-bold text-primary min-w-fit">k)</span>
-                      <p className="text-base text-white/70">Consulting in business intelligence, data science, analytics, data warehousing, executive dashboards, institutional reporting, decision-support systems, performance monitoring, and operational intelligence;</p>
-                    </div>
-                    <div className="flex gap-4">
-                      <span className="font-bold text-primary min-w-fit">l)</span>
-                      <p className="text-base text-white/70">Document management, records management, information lifecycle management, privacy, retention policies, archive digitization, and information compliance services;</p>
-                    </div>
-                    <div className="flex gap-4">
-                      <span className="font-bold text-primary min-w-fit">m)</span>
-                      <p className="text-base text-white/70">Implementation and operation of customer support systems, help desk, service desk, ITSM, CRM, workflow, ticketing, contact centers, and service automation;</p>
-                    </div>
-                    <div className="flex gap-4">
-                      <span className="font-bold text-primary min-w-fit">n)</span>
-                      <p className="text-base text-white/70">Outsourcing, managed services, technical assistance, preventive and corrective maintenance, assisted operation, and functional, application, and technology support;</p>
-                    </div>
-                    <div className="flex gap-4">
-                      <span className="font-bold text-primary min-w-fit">o)</span>
-                      <p className="text-base text-white/70">Training, technical and executive capacity building, workshops, mentoring, coaching, knowledge transfer, and institutional development programs;</p>
-                    </div>
-                    <div className="flex gap-4">
-                      <span className="font-bold text-primary min-w-fit">p)</span>
-                      <p className="text-base text-white/70">Promotion, organization, and facilitation of professional and institutional certifications, directly or through partnerships or agreements with accredited entities, where legally permitted;</p>
-                    </div>
-                    <div className="flex gap-4">
-                      <span className="font-bold text-primary min-w-fit">q)</span>
-                      <p className="text-base text-white/70">Sale, resale, import, export, representation, distribution, installation, and support of software, hardware, IT equipment, telecom equipment, licenses, subscriptions, digital solutions, accessories, technological consumables, stationery services, printing, graphic design, and internet café services;</p>
-                    </div>
-                    <div className="flex gap-4">
-                      <span className="font-bold text-primary min-w-fit">r)</span>
-                      <p className="text-base text-white/70">Commercial and technical representation of brands, manufacturers, developers, integrators, operators, certification entities, and local or foreign technology partners;</p>
-                    </div>
-                    <div className="flex gap-4">
-                      <span className="font-bold text-primary min-w-fit">s)</span>
-                      <p className="text-base text-white/70">Installation, maintenance, and technical support of telecommunications equipment and satellite television reception systems;</p>
-                    </div>
-                    <div className="flex gap-4">
-                      <span className="font-bold text-primary min-w-fit">t)</span>
-                      <p className="text-base text-white/70">Sale of recharges, subscriptions, and activation of satellite television services, including providers such as ZAP and DStv, including related commercial intermediation and collection services;</p>
-                    </div>
-                    <div className="flex gap-4">
-                      <span className="font-bold text-primary min-w-fit">u)</span>
-                      <p className="text-base text-white/70">Participation in public or private projects in sectors such as public administration, social protection, finance, insurance, banking, health, education, telecommunications, energy, industry, logistics, extractive industries, and other economic sectors;</p>
-                    </div>
-                    <div className="flex gap-4">
-                      <span className="font-bold text-primary min-w-fit">v)</span>
-                      <p className="text-base text-white/70">Any other complementary, accessory, subsidiary, or related activities legally permitted.</p>
-                    </div>
-                  </div>
-                </div>
-              )}
+         <div className="mb-6 max-w-8xl mx-auto">
+            <div className="bg-background rounded-lg p-3 border-3 border-primary">
+              <h3 className="text-xl font-semibold text-primary mb-2">Corporate Purpose</h3>
+              <p className = "text-sm text-white leading-relaxed">
+                We are committed to helping organizations leverage technology as a strategic enabler for innovation, efficiency, resilience, and sustainable growth. Through trusted partnerships and engineering excellence, we deliver solutions that create lasting value and measurable impact.
+              </p>
             </div>
           </div>
-
+          
+        <h2 className="text-3xl font-bold mb-6 text-primary text-center border-b-2 border-background/30 pb-4"><span className="text-background">Our</span> Services</h2>
+          
           {/* Service Cards */}
-          <div className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-8xl mx-auto">
+          <div className="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3 max-w-8xl mx-auto">
             {[
-              { title: 'Business Solutions', icon: Briefcase, description: 'Enterprise-level solutions tailored to your business needs' },
-              { title: 'Cloud Solutions', icon: Cloud, description: 'Scalable cloud infrastructure and migration services' },
-              { title: 'Consulting & Professional Services', icon: Users, description: 'Expert guidance for your digital transformation journey' },
-              { title: 'Hardware Services', icon: Cpu, description: 'Complete hardware provisioning and support' },
-              { title: 'IT Security Solutions', icon: Shield, description: 'Comprehensive security and compliance solutions' },
-              { title: 'Outsourcing Services', icon: Building2, description: 'Dedicated teams and managed services' },
-              { title: 'Printing Solutions', icon: Printer, description: 'Print management and workflow optimization' },
-              { title: 'Deployment & Integration', icon: Zap, description: 'Seamless system integration and deployment' }
+              { key: 'Software Engineering', title: 'Software Engineering', icon: Briefcase, description: 'Custom software and application development' },
+              { key: 'Cloud Solutions', title: 'Cloud Solutions', icon: Cloud, description: 'Scalable cloud infrastructure and migration' },
+              { key: 'DevOps', title: 'DevOps & Platform Engineering', icon: Zap, description: 'CI/CD and continuous deployment solutions' },
+              { key: 'Cybersecurity', title: 'Cybersecurity Services', icon: Shield, description: 'Advanced security and threat protection' },
+              { key: 'Digital Transformation', title: 'Digital Transformation', icon: Cpu, description: 'Strategic digital transformation guidance' },
+              { key: 'Data Intelligence', title: 'Data & Business Intelligence', icon: Users, description: 'Analytics, dashboards, and data solutions' },
+              { key: 'Managed Services', title: 'Managed Services', icon: Building2, description: 'IT managed services and outsourcing' },
+              { key: 'IT Governance', title: 'Risk Management, Compliance and Governance', icon: Briefcase, description: 'Governance frameworks and compliance' },
+              { key: 'Training', title: 'Training & Capacity', icon: Users, description: 'Technical training and development' },
+              { key: 'Technology Supply', title: 'Technology Supply', icon: Printer, description: 'Technology solutions and services' }
             ].map((service) => {
               const IconComponent = service.icon;
               return (
                 <div
-                  key={service.title}
-                  onClick={() => setSelectedService(service.title)}
-                  className="bg-white border border-primary/20 rounded-lg p-6 hover:shadow-lg hover:shadow-primary/30 hover:-translate-y-1 transition-all duration-300 cursor-pointer group"
+                  key={service.key}
+                  onClick={() => setSelectedService(service.key)}
+                  className="relative bg-white border border-primary/20 rounded p-3 hover:bg-primary/5 hover:border-primary/50 hover:shadow-md hover:shadow-primary/40 hover:-translate-y-1 transition-all duration-300 cursor-pointer group overflow-visible"
                 >
-                  <div className="mb-4 inline-flex items-center justify-center h-12 w-12 rounded-lg bg-primary/10 group-hover:bg-primary/20 transition-colors">
-                    <IconComponent className="h-6 w-6 text-primary" />
+                  {/* Tooltip Balloon */}
+                  <div className="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-2 opacity-0 group-hover:opacity-100 transition-all duration-200 pointer-events-none z-50">
+                    <div className="bg-primary text-white text-xs px-3 py-2 rounded-full font-semibold shadow-lg whitespace-nowrap">
+                      💬 Click to Read More
+                    </div>
+                    <div className="absolute top-full left-1/2 transform -translate-x-1/2 w-0 h-0 border-l-3 border-r-3 border-t-3 border-l-transparent border-r-transparent border-t-primary"></div>
                   </div>
-                  <h3 className="text-lg font-semibold text-background mb-2">{service.title}</h3>
-                  <p className="text-sm text-secondary">{service.description}</p>
+                  
+                  <div className="mb-2 inline-flex items-center justify-center h-9 w-9 rounded bg-primary/10 group-hover:bg-primary/20 transition-colors">
+                    <IconComponent className="h-4 w-4 text-primary" />
+                  </div>
+                  <h3 className="text-sm font-semibold text-background mb-0.5">{service.title}</h3>
+                  <p className="text-xs text-secondary line-clamp-2">{service.description}</p>
                 </div>
               );
             })}
           </div>
+          
 
-        </div>
         
       </div>
 
@@ -270,45 +209,47 @@ export default function ServicesSection() {
             {/* Close Button */}
             <button
               onClick={() => setSelectedService(null)}
-              className="absolute top-6 right-6 p-2 hover:bg-primary/10 rounded-lg transition-colors z-10"
+              className="absolute top-4 right-4 p-2 hover:bg-primary/10 rounded-lg transition-colors z-10"
             >
-              <X className="w-6 h-6 text-background" />
+              <X className="w-5 h-5 text-background" />
             </button>
 
             {/* Modal Body */}
-            <div className="p-8">
-              <div className="mb-6">
-                <div className="inline-flex items-center justify-center h-14 w-14 rounded-lg bg-primary/10 mb-4">
-                  <svg className="h-7 w-7 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    {selectedService === 'Business Solutions' && <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />}
+            <div className="p-6">
+              <div className="mb-4">
+                <div className="inline-flex items-center justify-center h-12 w-12 rounded-lg bg-primary/10 mb-3">
+                  <svg className="h-6 w-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    {selectedService === 'Software Engineering' && <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />}
                     {selectedService === 'Cloud Solutions' && <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M9 19l3 3m0 0l3-3m-3 3v-6" />}
-                    {selectedService === 'Consulting & Professional Services' && <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 20h5v-2a3 3 0 00-5.856-1.487M15 10a3 3 0 11-6 0 3 3 0 016 0zm6 0a2 2 0 11-4 0 2 2 0 014 0zM7 20H4v-2a6 6 0 0112 0v2H7z" />}
-                    {selectedService === 'Hardware Services' && <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />}
-                    {selectedService === 'IT Security Solutions' && <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />}
-                    {selectedService === 'Outsourcing Services' && <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />}
-                    {selectedService === 'Printing Solutions' && <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2h-6a2 2 0 00-2 2v4a2 2 0 002 2z" />}
-                    {selectedService === 'Deployment & Integration' && <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M13 10V3L4 14h7v7l9-11h-7z" />}
+                    {selectedService === 'DevOps' && <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M13 10V3L4 14h7v7l9-11h-7z" />}
+                    {selectedService === 'Cybersecurity' && <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />}
+                    {selectedService === 'Digital Transformation' && <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />}
+                    {selectedService === 'Data Intelligence' && <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />}
+                    {selectedService === 'Managed Services' && <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />}
+                    {selectedService === 'IT Governance' && <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 20h5v-2a3 3 0 00-5.856-1.487M15 10a3 3 0 11-6 0 3 3 0 016 0zm6 0a2 2 0 11-4 0 2 2 0 014 0zM7 20H4v-2a6 6 0 0112 0v2H7z" />}
+                    {selectedService === 'Training' && <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 6.253v13m0-13C6.228 6.228 2 10.228 2 15s4.228 8.772 10 8.772c5.771 0 10-3.956 10-8.772S17.771 6.253 12 6.253z" />}
+                    {selectedService === 'Technology Supply' && <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2h-6a2 2 0 00-2 2v4a2 2 0 002 2z" />}
                   </svg>
                 </div>
-                <h2 className="text-2xl font-bold text-background mb-2">
-                  {serviceDetails[selectedService].title}
+                <h2 className="text-xl font-bold text-background mb-1">
+                  {serviceDetails[selectedService]?.title}
                 </h2>
-                <p className="text-base text-secondary">
-                  {serviceDetails[selectedService].description}
+                <p className="text-sm text-secondary">
+                  {serviceDetails[selectedService]?.description}
                 </p>
               </div>
 
               <div>
-                <h3 className="text-lg font-semibold text-background mb-4">Key Features:</h3>
-                <ul className="space-y-3">
-                  {serviceDetails[selectedService].features.map((feature, index) => (
+                <h3 className="text-base font-semibold text-background mb-3">Key Services:</h3>
+                <ul className="space-y-2">
+                  {serviceDetails[selectedService]?.features.map((feature, index) => (
                     <li key={index} className="flex items-start gap-3">
                       <span className="inline-flex items-center justify-center h-5 w-5 rounded-full bg-primary/20 mt-0.5 shrink-0">
                         <svg className="h-3 w-3 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7"></path>
                         </svg>
                       </span>
-                      <span className="text-base text-secondary">{feature}</span>
+                      <span className="text-sm text-secondary">{feature}</span>
                     </li>
                   ))}
                 </ul>
@@ -316,7 +257,7 @@ export default function ServicesSection() {
 
               <button
                 onClick={() => setSelectedService(null)}
-                className="mt-8 w-full btn-orange"
+                className="mt-6 w-full btn-orange text-sm"
               >
                 Get in Touch
               </button>
